@@ -1,0 +1,678 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ฝึกทำข้อสอบนายหน้าประกันวินาศภัย | srikrung168</title>
+<meta name="description" content="แบบฝึกทำข้อสอบเสมือนจริง เพื่อขอรับใบอนุญาตนายหน้าประกันวินาศภัย 7 หมวด 286 ข้อ พร้อมเฉลย โดยพี่เม่น srikrung168">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#004B4D; --teal2:#097577; --teal3:#1F9294; --teal4:#28BCBE;
+  --orange:#FFA226; --orange2:#F28A00; --orange3:#FFB85A; --orange4:#FFCB86;
+  --g1:#8B8B8B; --g2:#B2B2B2; --g3:#E6E6E6; --bg:#F4F7F7;
+  --ok:#0E7C47; --okbg:#E3F4EA; --bad:#B42318; --badbg:#FDECEA;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:'Sarabun',system-ui,sans-serif;font-size:17px;line-height:1.6;color:#1d2b2b;background:var(--bg)}
+h1,h2,h3,.k{font-family:'Kanit',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.3;margin:0}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:860px;margin:0 auto;padding:16px}
+header.top{background:var(--teal);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px}
+header.top img{width:44px;height:auto;display:block;border-radius:2px}
+header.top .t1{font-family:'Kanit',system-ui,sans-serif;font-weight:600;font-size:19px}
+header.top .t2{color:var(--orange4);font-size:14px}
+.hidden{display:none!important}
+.card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 1px 3px rgba(0,75,77,.08);margin-bottom:16px}
+.hero{background:var(--teal);color:#fff;border-radius:16px;padding:24px;margin-bottom:16px}
+.hero h1{font-size:26px;font-weight:700}
+.hero p{color:var(--orange4);margin:8px 0 0}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.stat{background:var(--teal2);border-radius:12px;padding:8px 14px;font-size:14px}
+.stat b{font-family:'Kanit',system-ui,sans-serif;font-size:20px;display:block;color:#fff}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.mode{border:2px solid var(--g3);border-radius:16px;padding:16px;background:#fff;text-align:left;transition:border-color .15s}
+.mode:hover,.mode.sel{border-color:var(--teal3)}
+.mode.sel{background:#F0F8F8}
+.mode h3{font-size:18px;color:var(--teal)}
+.mode p{margin:4px 0 0;font-size:15px;color:#4a5a5a}
+label.lbl{font-family:'Kanit',system-ui,sans-serif;font-weight:600;color:var(--teal);display:block;margin:16px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--teal3);background:#fff;color:var(--teal);border-radius:999px;padding:6px 14px;font-size:15px}
+.chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+input[type=text],select{font:inherit;padding:10px 12px;border:1.5px solid var(--g2);border-radius:12px;background:#fff;min-width:0}
+input[type=text]{width:100%}
+.btn{border:0;border-radius:16px;padding:12px 22px;font-family:'Kanit',system-ui,sans-serif;font-weight:600;font-size:17px}
+.btn-main{background:var(--orange);color:var(--teal)}
+.btn-main:hover{background:var(--orange3)}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-ghost{background:#fff;color:var(--teal);border:1.5px solid var(--teal3)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.note{font-size:14px;color:#5b6b6b}
+/* exam */
+.bar{position:sticky;top:0;z-index:5;background:var(--teal);color:#fff}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;padding-bottom:10px}
+.timer{font-family:'Kanit',system-ui,sans-serif;font-weight:600;font-size:20px;background:var(--teal2);border-radius:10px;padding:4px 12px;min-width:92px;text-align:center}
+.timer.low{background:var(--orange);color:var(--teal)}
+.prog{height:6px;background:var(--teal2)}
+.prog i{display:block;height:100%;background:var(--orange);width:0;transition:width .2s}
+.qmeta{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--teal2);margin-bottom:8px;flex-wrap:wrap}
+.tag{background:#E8F3F3;color:var(--teal);border-radius:8px;padding:2px 10px;font-size:13px}
+.scn{background:#FFF6E8;border-left:4px solid var(--orange);border-radius:8px;padding:10px 14px;margin-bottom:12px;font-size:16px}
+.scn b{font-family:'Kanit',system-ui,sans-serif;color:var(--teal)}
+.qtext{font-size:19px;font-weight:600;white-space:pre-line;margin-bottom:14px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:#fff;border:1.5px solid var(--g3);border-radius:14px;padding:12px 14px;font-size:17px;color:#1d2b2b}
+.opt:hover{border-color:var(--teal3)}
+.opt .l{flex:none;width:32px;height:32px;border-radius:50%;background:#E8F3F3;color:var(--teal);display:grid;place-items:center;font-family:'Kanit',system-ui,sans-serif;font-weight:600}
+.opt.pick{border-color:var(--teal);background:#F0F8F8}
+.opt.pick .l{background:var(--teal);color:#fff}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.right .l{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt.wrong .l{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.fb{margin-top:12px;border-radius:12px;padding:10px 14px;font-weight:600}
+.fb.ok{background:var(--okbg);color:var(--ok)}
+.fb.no{background:var(--badbg);color:var(--bad)}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.nav #nextBtn{justify-self:end}
+.nav #flagBtn{grid-column:1/-1;grid-row:2;justify-self:center;font-size:15px;padding:8px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px}
+.cell{border:1.5px solid var(--g3);background:#fff;border-radius:8px;padding:6px 0;font-family:'Kanit',system-ui,sans-serif;font-size:14px;color:var(--teal)}
+.cell.ans{background:var(--teal3);border-color:var(--teal3);color:#fff}
+.cell.cur{outline:3px solid var(--orange);outline-offset:1px}
+.cell.flag{box-shadow:inset 0 -4px 0 var(--orange)}
+.cell.r{background:var(--ok);border-color:var(--ok);color:#fff}
+.cell.w{background:var(--bad);border-color:var(--bad);color:#fff}
+.flagbtn.on{background:var(--orange4)}
+.subjbtn{border:1.5px solid var(--teal3);background:#fff;color:var(--teal);border-radius:999px;padding:2px 12px;font-size:13px;font-family:'Kanit',system-ui,sans-serif}
+.subjbtn.off{background:var(--teal);color:#fff;border-color:var(--teal)}
+.tag.masked{display:none}
+/* result */
+.score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.ring{width:130px;height:130px;border-radius:50%;display:grid;place-items:center;flex:none}
+.ring div{width:104px;height:104px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center}
+.ring b{font-family:'Kanit',system-ui,sans-serif;font-size:30px;color:var(--teal);display:block;line-height:1}
+.pass{font-family:'Kanit',system-ui,sans-serif;font-weight:700;font-size:26px}
+.pass.y{color:var(--ok)} .pass.n{color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--g3);text-align:left}
+th{font-family:'Kanit',system-ui,sans-serif;font-weight:600;color:var(--teal)}
+td.n{text-align:right;white-space:nowrap}
+.mini{height:8px;background:var(--g3);border-radius:4px;overflow:hidden;min-width:60px}
+.mini i{display:block;height:100%;background:var(--teal3)}
+.rv{border-top:1px solid var(--g3);padding:14px 0}
+.rv .qtext{font-size:17px}
+.rv .opt{font-size:15px;padding:8px 12px}
+.rv .opt .l{width:26px;height:26px;font-size:14px}
+#modal{position:fixed;inset:0;background:rgba(0,40,41,.55);display:grid;place-items:center;z-index:50;padding:16px}
+#modal .box{background:#fff;border-radius:16px;padding:22px;max-width:420px;width:100%}
+#modal p{margin:0 0 18px;font-size:17px}
+.opt-check{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:16px}
+.opt-check input{width:20px;height:20px;accent-color:var(--teal)}
+.login{max-width:420px;margin:24px auto}
+.login input{width:100%;font:inherit;padding:11px 12px;border:1.5px solid var(--g2);border-radius:12px;margin-bottom:12px}
+.login .err{color:var(--bad);font-weight:600;min-height:24px;margin-bottom:8px}
+.userbar{margin-left:auto;text-align:right;font-size:13px;color:var(--orange4);line-height:1.4}
+.userbar b{color:#fff;font-family:'Kanit',system-ui,sans-serif;font-weight:500;font-size:14px}
+.userbar button{background:transparent;border:1px solid var(--orange4);color:var(--orange4);border-radius:8px;padding:1px 8px;font-size:12px;margin-top:2px}
+#wm{position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.07;background-repeat:repeat}
+.busy{position:fixed;inset:0;background:rgba(255,255,255,.6);display:grid;place-items:center;z-index:60;font-family:'Kanit',system-ui,sans-serif;color:var(--teal);font-size:18px}
+footer{color:#5b6b6b;font-size:13px;text-align:center;padding:18px 16px 28px}
+footer b{color:var(--teal)}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:12px}
+  .hero h1{font-size:22px}
+  .qtext{font-size:17px}
+  .opt{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="topbar">
+  <div class="wrap">
+    <img src="data:image/png;base64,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" alt="srikrung168">
+    <div><div class="t1">ฝึกทำข้อสอบนายหน้าประกันวินาศภัย</div><div class="t2">ติวสอบใบอนุญาตกับพี่เม่น @srikrung168 · สำหรับสมาชิก</div></div>
+    <div class="userbar hidden" id="userbar"><b id="uName"></b><br><span id="uExp"></span><br><button id="logoutBtn">ออกจากระบบ</button></div>
+  </div>
+</header>
+
+<!-- LOGIN -->
+<main id="login" class="wrap hidden">
+  <section class="card login">
+    <h2 style="font-size:22px;color:var(--teal)">เข้าสู่ระบบสมาชิก</h2>
+    <p class="note" style="margin:6px 0 16px">ใช้ Username และรหัสผ่านที่ได้รับจากพี่เม่น บัญชีหนึ่งใช้ได้ทีละเครื่อง</p>
+    <form id="loginForm" autocomplete="on">
+      <label class="lbl" for="lUser">Username</label>
+      <input type="text" id="lUser" autocomplete="username" autocapitalize="off" spellcheck="false" required>
+      <label class="lbl" for="lPass">รหัสผ่าน</label>
+      <input type="password" id="lPass" autocomplete="current-password" required>
+      <div class="err" id="lErr"></div>
+      <button class="btn btn-main" id="loginBtn" type="submit" style="width:100%">เข้าสู่ระบบ</button>
+    </form>
+    <p class="note" style="margin-top:14px">ยังไม่มีบัญชี หรือบัญชีหมดอายุ ติดต่อพี่เม่น @srikrung168</p>
+  </section>
+</main>
+<div id="wm" class="hidden"></div>
+<div id="busy" class="busy hidden">กำลังโหลด...</div>
+
+<!-- HOME -->
+<main id="home" class="wrap hidden">
+  <section class="hero">
+    <h1>สนามซ้อมสอบใบอนุญาตนายหน้าประกันวินาศภัย</h1>
+    <p>สุ่มข้อสอบทุกครั้ง จับเวลา ตรวจคะแนนทันที พร้อมเฉลยรายข้อ</p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="card">
+    <h2 style="font-size:20px;color:var(--teal)">เลือกรูปแบบการฝึก</h2>
+    <div class="modes" style="margin-top:12px">
+      <button class="mode sel" data-mode="exam"><h3>สอบเสมือนจริง</h3><p>120 ข้อ 3 ชั่วโมง สัดส่วนเหมือนสนามสอบจริง ดูเฉลยหลังส่ง</p></button>
+      <button class="mode" data-mode="practice"><h3>ฝึกรายวิชา</h3><p>เลือกหมวดเอง เฉลยทันทีทุกข้อ ไม่จับเวลา</p></button>
+      <button class="mode" data-mode="wrong"><h3>ทวนข้อที่เคยตอบผิด</h3><p id="wrongInfo">ยังไม่มีข้อที่ตอบผิด</p></button>
+    </div>
+
+    <div id="blueprint" class="note" style="margin-top:14px;background:#F0F8F8;border-radius:12px;padding:12px 14px"></div>
+    <div id="optSubjects">
+      <label class="lbl">หมวดวิชา</label>
+      <div class="chips" id="chips"></div>
+    </div>
+
+    <div class="row" id="optCount">
+      <div>
+        <label class="lbl">จำนวนข้อ</label>
+        <select id="count"></select>
+      </div>
+      <div id="optTime">
+        <label class="lbl">เวลา (นาที)</label>
+        <select id="minutes"></select>
+      </div>
+    </div>
+
+    <label class="lbl">การจัดเรียงข้อสอบ</label>
+    <div class="chips" id="orderChips">
+      <button class="chip on" data-ord="group">เรียงตามหมวด สลับข้อภายในหมวด</button>
+      <button class="chip" data-ord="mix">คละทุกหมวด</button>
+      <button class="chip" data-ord="fixed">ตามลำดับในหนังสือ</button>
+    </div>
+    <label class="opt-check"><input type="checkbox" id="shuffleOpt" checked> สลับตำแหน่งตัวเลือก ก ข ค ง ด้วย</label>
+    <label class="opt-check"><input type="checkbox" id="showSubj" checked> แสดงชื่อหมวดวิชาระหว่างทำข้อสอบ (ในห้องสอบจริงจะไม่มีชื่อหมวดให้เห็น กดเปิด-ปิดระหว่างทำได้)</label>
+    <p class="note" style="margin:4px 0 0">ทุกครั้งที่เริ่มใหม่ ลำดับข้อและตัวเลือกจะไม่เหมือนเดิม ช่วยให้ฝึกจากความเข้าใจ ไม่ใช่จำตำแหน่งคำตอบ ตัวเลือกอย่าง "ถูกทุกข้อ" หรือ "ถูกทั้งข้อ ก และ ค" ระบบจะคงไว้ที่เดิมเพื่อไม่ให้ความหมายเปลี่ยน</p>
+
+    <input type="hidden" id="pname">
+
+    <div class="row" style="margin-top:20px">
+      <button class="btn btn-main" id="startBtn">เริ่มทำข้อสอบ</button>
+      <span class="note" id="startNote"></span>
+    </div>
+  </section>
+
+  <p class="note">คลังข้อสอบรวบรวมจาก "แนวข้อสอบความรู้เพื่อขอรับใบอนุญาตนายหน้าประกันวินาศภัย" ของศรีกรุงโบรคเกอร์ และ "คู่มือเตรียมสอบความรู้เพื่อขอรับใบอนุญาตตัวแทน-นายหน้าประกันวินาศภัย" ใช้เพื่อฝึกทบทวน ไม่ใช่ข้อสอบจริงของ คปภ. ข้อความบางส่วนแปลงจากภาพสแกน อาจมีคำสะกดคลาดเคลื่อนเล็กน้อย กฎหมาย อัตราเบี้ย และวงเงินคุ้มครองบางข้ออาจมีการแก้ไขแล้ว โปรดตรวจกับประกาศ คปภ. ฉบับปัจจุบัน</p>
+</main>
+
+<!-- QUIZ -->
+<div id="quiz" class="hidden">
+  <div class="bar">
+    <div class="wrap">
+      <div class="k" id="qcounter" style="font-weight:600">ข้อ 1 / 60</div>
+      <div class="row" style="gap:8px">
+        <div class="timer" id="timer">--:--</div>
+        <button class="btn btn-main" id="submitTop" style="padding:6px 14px;font-size:15px">ส่งคำตอบ</button>
+      </div>
+    </div>
+    <div class="prog"><i id="progBar"></i></div>
+  </div>
+  <main class="wrap">
+    <section class="card">
+      <div class="qmeta"><span class="row" style="gap:8px"><span class="tag" id="qsubject"></span><button type="button" class="subjbtn" id="subjBtn" aria-pressed="true">ซ่อนชื่อหมวด</button></span><span id="qanswered"></span></div>
+      <div class="scn hidden" id="qscn"></div>
+      <div class="qtext" id="qtext"></div>
+      <div class="opts" id="qopts"></div>
+      <div id="qfb"></div>
+      <div class="nav">
+        <button class="btn btn-ghost" id="prevBtn">ข้อก่อนหน้า</button>
+        <button class="btn btn-ghost flagbtn" id="flagBtn">ทำเครื่องหมายไว้ดูอีกครั้ง</button>
+        <button class="btn btn-teal" id="nextBtn">ข้อถัดไป</button>
+      </div>
+    </section>
+    <section class="card">
+      <div class="row" style="justify-content:space-between;margin-bottom:10px">
+        <h3 style="font-size:17px;color:var(--teal)">ไปยังข้อ</h3>
+        <span class="note">สีเขียว = ตอบแล้ว · ขีดส้ม = ทำเครื่องหมายไว้</span>
+      </div>
+      <div class="grid" id="qgrid"></div>
+      <div class="row" style="margin-top:16px;justify-content:space-between">
+        <button class="btn btn-ghost" id="quitBtn">ออกไปหน้าแรก</button>
+        <button class="btn btn-main" id="submitBtn">ส่งคำตอบและดูผล</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- RESULT -->
+<main id="result" class="wrap hidden">
+  <section class="card">
+    <div class="score">
+      <div class="ring" id="ring"><div><span><b id="pct">0%</b><span class="note" id="raw"></span></span></div></div>
+      <div>
+        <div class="pass" id="passTxt"></div>
+        <div id="resMeta" class="note"></div>
+        <div id="sendStatus" class="note"></div>
+      </div>
+    </div>
+  </section>
+  <section class="card">
+    <h2 style="font-size:19px;color:var(--teal);margin-bottom:8px">คะแนนรายหมวด</h2>
+    <table><thead><tr><th>หมวดวิชา</th><th style="text-align:right">ถูก</th><th style="width:30%"></th></tr></thead><tbody id="bySubj"></tbody></table>
+  </section>
+  <section class="card">
+    <div class="row" style="justify-content:space-between">
+      <h2 style="font-size:19px;color:var(--teal)">เฉลยรายข้อ</h2>
+      <select id="rvFilter"><option value="wrong">เฉพาะข้อที่ผิดและไม่ได้ตอบ</option><option value="all">ทุกข้อ</option></select>
+    </div>
+    <div id="review"></div>
+  </section>
+  <div class="row" style="margin-bottom:24px">
+    <button class="btn btn-main" id="againBtn">ทำชุดใหม่</button>
+    <button class="btn btn-ghost" id="homeBtn">กลับหน้าแรก</button>
+  </div>
+</main>
+
+<div id="modal" class="hidden"><div class="box"><p id="mText"></p><div class="row" style="justify-content:flex-end"><button class="btn btn-ghost" id="mNo">ยกเลิก</button><button class="btn btn-main" id="mYes">ตกลง</button></div></div></div>
+
+<footer>
+  ติวสอบโดย <b>พี่เม่น ปราโมทย์ สิริดิกิจ</b> ใบอนุญาตนายหน้าประกันวินาศภัย เลขที่ 6104030150<br>
+  สนใจอาชีพนายหน้าประกันภัยกับศรีกรุงโบรคเกอร์ สอบถามพี่เม่น @srikrung168
+</footer>
+
+<script>
+/* ===== ตั้งค่า (แก้ได้) ===== */
+const CONFIG = {
+  examMinutes: 180,       // เวลาสอบเสมือนจริง (นาที) = 3 ชั่วโมง
+  pointsPerQ: 2,          // คะแนนต่อข้อ (120 ข้อ = 240 คะแนน)
+  passPercent: 60,        // เกณฑ์แสดงสีในโหมดฝึก
+  /* โครงสร้างข้อสอบจริง: ส่วนที่ 1 จรรยาบรรณ 10 ข้อ ผ่าน 70% / ส่วนที่ 2 รวม 110 ข้อ ผ่าน 60% */
+  parts: [
+    { name: 'ส่วนที่ 1 จรรยาบรรณและศีลธรรมของนายหน้าประกันวินาศภัย', pass: 70,
+      groups: [ { label: 'จรรยาบรรณ', ethics: { perPrinciple: 1, extra: 4 }, pick: { ethics: 10 } } ] },
+    { name: 'ส่วนที่ 2 ความรู้เกี่ยวกับการประกันภัยและกฎหมาย', pass: 60,
+      groups: [
+        /* ไม่มีสัดส่วนตายตัว: ใช้ค่ากลางด้านล่าง แล้วสุ่มเพิ่ม/ลดหมวดละ 1 ข้อทุกรอบ โดยรวมยังเป็น 70 ข้อ */
+        { label: 'ความรู้เกี่ยวกับการประกันวินาศภัย', jitter: 1, pick: { principle: 12, fire: 12, motor: 12, cmi: 12, marine: 11, misc: 11 } },
+        { label: 'ป.พ.พ. ว่าด้วยการประกันภัย', pick: { civil: 20 } },
+        { label: 'พ.ร.บ.ประกันวินาศภัย', pick: { act: 20 } }
+      ] }
+  ],
+  apiUrl: '__API_URL__'   // URL ของ Google Apps Script Web App (ลงท้ายด้วย /exec)
+};
+/* =========================== */
+
+/* ข้อสอบโหลดจากเซิร์ฟเวอร์หลังล็อกอิน (ไม่มีคลังข้อสอบฝังในหน้านี้) */
+let META = null, USER = null, TOKEN = null;
+let SUBJ = {}, ETH = {}, ORDER = [];
+const ALL_ORDER = ['ethics','principle','fire','motor','marine','misc','civil','act','reins'];
+const LET = ['ก','ข','ค','ง'];
+const $ = id => document.getElementById(id);
+
+const store = {
+  key(k){ return 'sk168m_' + (USER && ['wrong','best','name'].includes(k) ? USER.username + '_' : '') + k; },
+  get(k, d){ try{ const v = localStorage.getItem(this.key(k)); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(this.key(k), JSON.stringify(v)); }catch(e){} },
+  del(k){ try{ localStorage.removeItem(this.key(k)); }catch(e){} }
+};
+
+let mode = 'exam', chosen = new Set(ORDER), S = null, tick = null, ordMode = store.get('ord','group');
+
+/* ตัวเลือกที่อ้างถึงตัวอักษรของตัวเลือกอื่น หรือเป็นตัวเลือกสรุป ต้องอยู่ที่เดิม */
+const LOCK_RE = /(ทุกข้อ|ไม่มีข้อใด|ข้อใดถูก|ถูกทั้ง|ผิดทั้ง|ทั้งข้อ|ถูกเฉพาะ|ผิดเฉพาะ|ทั้ง\s*[กขค]\.?\s*(และ|,)|ข้อ\s*[กขคง]\b|^[กขคง]\.?\s*(และ|,))/;
+function optionOrder(q, doShuffle){
+  const idx = [0,1,2,3];
+  if(!doShuffle) return idx;
+  const refs = q.o.some(o => /(^|\s|ข้อ\s*)[กขคง]\.?\s*(และ|,|หรือ)\s*(ข้อ\s*)?[กขคง]/.test(o) || /ข้อ\s*[กขคง](\.|\s|$)/.test(o));
+  if(refs) return idx;                       // ตัวเลือกอ้างตัวอักษร: ไม่สลับทั้งข้อ
+  const locked = idx.filter(i => LOCK_RE.test(q.o[i]));
+  const free = shuffle(idx.filter(i => !locked.includes(i)));
+  return idx.map(i => locked.includes(i) ? i : free.shift());
+}
+function arrange(qs){
+  if(ordMode === 'mix') return shuffle(qs);
+  const bySub = {};
+  qs.forEach(q => (bySub[q.subject] = bySub[q.subject] || []).push(q));
+  return ORDER.filter(s => bySub[s]).flatMap(s =>
+    ordMode === 'fixed' ? bySub[s].sort((a,b) => a._i - b._i) : shuffle(bySub[s]));
+}
+
+function shuffle(a){ a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+/* ---------- HOME ---------- */
+function renderStats(){
+  const cnt = META.counts;
+  const best = store.get('best', null);
+  $('stats').innerHTML =
+    `<div class="stat"><b>${META.total}</b>ข้อในคลัง</div><div class="stat"><b>${ORDER.length}</b>หมวดวิชา</div>` +
+    (best!==null ? `<div class="stat"><b>${best}%</b>คะแนนสูงสุดของคุณ</div>` : '');
+  $('chips').innerHTML = ORDER.map(s =>
+    `<button class="chip ${chosen.has(s)?'on':''}" data-s="${s}">${SUBJ[s]} (${cnt[s]})</button>`).join('');
+  const w = store.get('wrong', []);
+  $('wrongInfo').textContent = w.length ? `มี ${w.length} ข้อที่เคยตอบผิด ฝึกซ้ำจนจำได้` : 'ยังไม่มีข้อที่ตอบผิด';
+  const nm = store.get('name',''); if(nm && !$('pname').value) $('pname').value = nm;
+  renderOptions();
+}
+/* จำนวนข้อที่เลือกได้ (ต่อชุดไม่เกิน META.maxSet) */
+function poolForSetup(){
+  const total = mode==='wrong' ? store.get('wrong',[]).length : ORDER.filter(s => chosen.has(s)).reduce((a,s) => a + (META.counts[s]||0), 0);
+  return { length: Math.min(total, META.maxSet), all: total };
+}
+function renderOptions(){
+  document.querySelectorAll('.mode').forEach(b => b.classList.toggle('sel', b.dataset.mode===mode));
+  $('optSubjects').classList.toggle('hidden', mode!=='practice');
+  $('optCount').classList.toggle('hidden', mode==='exam');
+  $('blueprint').classList.toggle('hidden', mode!=='exam');
+  $('blueprint').innerHTML = '<b style="color:var(--teal)">สอบเสมือนจริงตามโครงสร้าง คปภ.</b> 120 ข้อ 240 คะแนน เวลา 3 ชั่วโมง<br>' +
+    CONFIG.parts.map(pt => `${pt.name}: ${partCount(pt)} ข้อ ต้องได้ไม่น้อยกว่า ${pt.pass}%` +
+      (pt.groups.length>1 ? '<br>' + pt.groups.map(g => `&nbsp;&nbsp;• ${g.label} ${Object.values(g.pick).reduce((a,b)=>a+b,0)} ข้อ${g.jitter?' (สุ่มจำนวนหมวดย่อยใหม่ทุกรอบ หมวดละ ±1 ข้อ)':''}`).join('<br>') : (pt.groups[0].ethics ? `<br>&nbsp;&nbsp;• ครบทั้ง ${Object.keys(ETH).length} หลักจรรยาบรรณ หลักละอย่างน้อย 1 ข้อ` : ''))).join('<br>') +
+    '<br>ต้องผ่านทั้ง 2 ส่วนจึงจะถือว่าสอบผ่าน';
+  const pool = poolForSetup();
+  const opts = [10,20,30,40,50,60,80,100].filter(n => n < pool.length);
+  opts.push(pool.length);
+  const def = mode==='exam' ? Math.min(CONFIG.examCount, pool.length) : Math.min(20, pool.length);
+  if(!opts.includes(def)) opts.push(def);
+  opts.sort((a,b)=>a-b);
+  $('count').innerHTML = [...new Set(opts)].map(n => `<option value="${n}" ${n===def?'selected':''}>${n===pool.length?n+(pool.all>pool.length?' (สูงสุดต่อชุด)':' (ทั้งหมด)'):n} ข้อ</option>`).join('');
+  $('minutes').innerHTML = [15,30,45,60,90,120,180].concat([CONFIG.examMinutes]).filter((v,i,a)=>a.indexOf(v)===i).sort((a,b)=>a-b)
+    .map(m => `<option value="${m}" ${m===CONFIG.examMinutes?'selected':''}>${m} นาที</option>`).join('');
+  if(mode==='exam'){ $('startBtn').disabled=false; $('startNote').textContent='เริ่มจับเวลาทันทีที่กด'; return; }
+  $('startBtn').disabled = pool.length===0;
+  $('startNote').textContent = pool.length===0 ? (mode==='wrong' ? 'ยังไม่มีข้อที่ตอบผิดให้ทวน' : 'เลือกอย่างน้อย 1 หมวด') :
+    (mode==='exam' ? `ผ่านเมื่อได้ ${CONFIG.passPercent}% ขึ้นไป` : '');
+}
+document.querySelectorAll('.mode').forEach(b => b.onclick = () => { mode = b.dataset.mode; renderOptions(); });
+$('orderChips').onclick = e => {
+  const b = e.target.closest('.chip'); if(!b) return;
+  ordMode = b.dataset.ord; store.set('ord', ordMode);
+  document.querySelectorAll('#orderChips .chip').forEach(c => c.classList.toggle('on', c.dataset.ord===ordMode));
+};
+$('chips').onclick = e => {
+  const b = e.target.closest('.chip'); if(!b) return;
+  const s = b.dataset.s; chosen.has(s) ? chosen.delete(s) : chosen.add(s);
+  b.classList.toggle('on', chosen.has(s)); renderOptions();
+};
+
+function partCount(pt){ return pt.groups.reduce((s,g)=>s+Object.values(g.pick).reduce((a,b)=>a+b,0),0); }
+$('startBtn').onclick = async () => {
+  const name = USER.name || USER.username;
+  const doShuf = $('shuffleOpt').checked; store.set('shufOpt', doShuf);
+  let picked;
+  try{
+    busy(true);
+    if(mode === 'exam'){
+      const r = await api('set', { mode: 'exam' });
+      picked = r.parts.flatMap((p, pi) => arrange(p).map(q => ({ q, part: pi })));
+    } else if(mode === 'wrong'){
+      const n = +$('count').value, ids = store.get('wrong', []);
+      const want = shuffle(ids).slice(0, n);
+      const r = await api('byIds', { ids: want });
+      const found = new Set(r.qs.map(q => q.id));
+      store.set('wrong', ids.filter(id => found.has(id) || !want.includes(id)));  // ตัดข้อที่ถูกนำออกจากคลังแล้ว
+      picked = arrange(r.qs).map(q => ({ q, part: null }));
+    } else {
+      const n = +$('count').value;
+      const r = await api('set', { mode: 'practice', subjects: ORDER.filter(s => chosen.has(s)), n });
+      picked = arrange(r.qs).map(q => ({ q, part: null }));
+    }
+  }catch(err){ busy(false); if(!err.auth) alertBox(err.message); return; }
+  busy(false);
+  if(!picked.length){ alertBox('ไม่พบข้อสอบในชุดที่เลือก'); renderStats(); return; }
+  S = {
+    mode, name,
+    items: picked.map(p => ({ q: p.q, part: p.part, order: optionOrder(p.q, doShuf), pick: null, flag: false })),
+    i: 0, start: Date.now(),
+    end: mode==='exam' ? Date.now() + CONFIG.examMinutes*60000 : null,
+    minutes: CONFIG.examMinutes
+  };
+  show('quiz'); renderQ(); startTimer();
+};
+
+/* ---------- QUIZ ---------- */
+function show(id){ ['login','home','quiz','result'].forEach(x => $(x).classList.toggle('hidden', x!==id)); $('wm').classList.toggle('hidden', id==='login'); $('topbar').classList.toggle('hidden', id==='quiz'); window.scrollTo(0,0); }
+function startTimer(){
+  clearInterval(tick);
+  const t = $('timer');
+  if(!S.end){ t.textContent = 'ไม่จับเวลา'; t.style.fontSize='14px'; return; }
+  t.style.fontSize='';
+  const f = () => {
+    const left = Math.max(0, S.end - Date.now());
+    const m = Math.floor(left/60000), s = Math.floor(left%60000/1000);
+    t.textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    t.classList.toggle('low', left < 5*60000);
+    if(left<=0){ clearInterval(tick); finish(true); }
+  };
+  f(); tick = setInterval(f, 1000);
+}
+function renderQ(){
+  const it = S.items[S.i], q = it.q, n = S.items.length, practice = S.mode!=='exam';
+  const answered = S.items.filter(x=>x.pick!==null).length;
+  $('qcounter').textContent = `ข้อ ${S.i+1} / ${n}`;
+  $('qanswered').textContent = `ตอบแล้ว ${answered}/${n}`;
+  $('progBar').style.width = (answered/n*100)+'%';
+  $('qsubject').textContent = SUBJ[q.subject] + (q.eth && ETH[q.eth] ? ' · ' + ETH[q.eth] : '') + (q.scan ? ' · แปลงจากภาพสแกน' : '');
+  $('qscn').classList.toggle('hidden', !q.s);
+  $('qscn').innerHTML = q.s ? `<b>สถานการณ์:</b> ${esc(q.s)}` : '';
+  $('qtext').textContent = q.q;
+  const locked = practice && it.pick!==null;
+  $('qopts').innerHTML = it.order.map((oi, k) => {
+    let cls = '';
+    if(locked){ if(oi===q.a) cls='right'; else if(oi===it.pick) cls='wrong'; }
+    else if(it.pick===oi) cls='pick';
+    return `<button class="opt ${cls}" data-o="${oi}" ${locked?'disabled':''}><span class="l">${LET[k]}</span><span>${esc(q.o[oi])}</span></button>`;
+  }).join('');
+  $('qfb').innerHTML = locked ? (it.pick===q.a ? '<div class="fb ok">ถูกต้อง</div>' :
+    `<div class="fb no">ยังไม่ถูก คำตอบที่ถูกคือข้อ ${LET[it.order.indexOf(q.a)]}</div>`) : '';
+  $('prevBtn').disabled = S.i===0;
+  $('nextBtn').textContent = S.i===n-1 ? 'ดูภาพรวม' : 'ข้อถัดไป';
+  $('flagBtn').classList.toggle('on', it.flag);
+  $('flagBtn').classList.toggle('hidden', practice);
+  $('qgrid').innerHTML = S.items.map((x, k) => {
+    let c = 'cell';
+    if(practice && x.pick!==null) c += x.pick===x.q.a ? ' r' : ' w';
+    else if(x.pick!==null) c += ' ans';
+    if(x.flag) c += ' flag'; if(k===S.i) c += ' cur';
+    return `<button class="${c}" data-k="${k}">${k+1}</button>`;
+  }).join('');
+}
+$('qopts').onclick = e => {
+  const b = e.target.closest('.opt'); if(!b || b.disabled) return;
+  S.items[S.i].pick = +b.dataset.o; renderQ();
+};
+$('prevBtn').onclick = () => { if(S.i>0){ S.i--; renderQ(); window.scrollTo(0,0);} };
+$('nextBtn').onclick = () => {
+  if(S.i < S.items.length-1){ S.i++; renderQ(); window.scrollTo(0,0); }
+  else $('qgrid').scrollIntoView({behavior:'smooth'});
+};
+$('flagBtn').onclick = () => { const it=S.items[S.i]; it.flag=!it.flag; renderQ(); };
+$('qgrid').onclick = e => { const b=e.target.closest('.cell'); if(!b) return; S.i=+b.dataset.k; renderQ(); window.scrollTo(0,0); };
+function ask(msg, yes, fn){
+  $('mText').textContent = msg; $('mYes').textContent = yes; $('modal').classList.remove('hidden');
+  $('mYes').onclick = () => { $('modal').classList.add('hidden'); fn(); };
+  $('mNo').onclick = () => $('modal').classList.add('hidden');
+}
+function confirmSubmit(){
+  const left = S.items.filter(x=>x.pick===null).length;
+  if(left) ask(`ยังไม่ได้ตอบอีก ${left} ข้อ ต้องการส่งคำตอบเลยหรือไม่`, 'ส่งคำตอบ', () => finish(false));
+  else finish(false);
+}
+$('submitBtn').onclick = confirmSubmit;
+$('submitTop').onclick = confirmSubmit;
+$('quitBtn').onclick = () => ask('ออกจากการสอบ คำตอบชุดนี้จะไม่ถูกบันทึก', 'ออก', () => { clearInterval(tick); show('home'); renderStats(); });
+
+/* ---------- RESULT ---------- */
+function finish(timeout){
+  clearInterval(tick);
+  const n = S.items.length, right = S.items.filter(x=>x.pick===x.q.a).length;
+  const pct = Math.round(right/n*100);
+  const usedMin = Math.max(1, Math.round((Date.now()-S.start)/60000));
+  // wrong-list memory
+  let wrong = new Set(store.get('wrong', []));
+  S.items.forEach(x => { if(x.pick===x.q.a) wrong.delete(x.q.id); else if(x.pick!==null || S.mode!=='practice') wrong.add(x.q.id); });
+  store.set('wrong', [...wrong]);
+  if(S.mode==='exam'){ const b = store.get('best', null); if(b===null || pct>b) store.set('best', pct); }
+
+  let pass = pct >= CONFIG.passPercent, partRes = [];
+  if(S.mode==='exam'){
+    partRes = CONFIG.parts.map((pt, pi) => {
+      const its = S.items.filter(x => x.part===pi), r = its.filter(x => x.pick===x.q.a).length;
+      const need = Math.ceil(its.length * pt.pass / 100);
+      return { name: pt.name, right: r, total: its.length, need, pass: r >= need, pct: Math.round(r/Math.max(1,its.length)*100) };
+    });
+    pass = partRes.every(p => p.pass);
+  }
+  $('pct').textContent = pct+'%';
+  $('raw').textContent = S.mode==='exam' ? `${right*CONFIG.pointsPerQ}/${n*CONFIG.pointsPerQ} คะแนน` : `ถูก ${right}/${n} ข้อ`;
+  const col = pass ? 'var(--ok)' : 'var(--orange)';
+  $('ring').style.background = `conic-gradient(${col} ${pct*3.6}deg, var(--g3) 0)`;
+  $('passTxt').className = 'pass ' + (pass?'y':'n');
+  $('passTxt').textContent = S.mode==='exam' ? (pass ? 'สอบผ่าน เก่งมาก' : 'ยังไม่ผ่าน ฝึกอีกนิด') : 'จบชุดฝึกแล้ว';
+  $('resMeta').innerHTML = esc((timeout ? 'หมดเวลา ระบบส่งคำตอบให้อัตโนมัติ · ' : '') + `ใช้เวลา ${usedMin} นาที · ถูก ${right}/${n} ข้อ`) +
+    partRes.map(p => `<div style="margin-top:6px;color:${p.pass?'var(--ok)':'var(--bad)'}"><b>${p.pass?'✓':'✗'} ${esc(p.name)}</b>: ถูก ${p.right}/${p.total} ข้อ (${p.right*CONFIG.pointsPerQ}/${p.total*CONFIG.pointsPerQ} คะแนน, ${p.pct}%) ต้องถูกอย่างน้อย ${p.need} ข้อ</div>`).join('');
+
+  const per = {};
+  S.items.forEach(x => { const s=x.q.subject; per[s]=per[s]||[0,0]; per[s][1]++; if(x.pick===x.q.a) per[s][0]++; });
+  $('bySubj').innerHTML = ORDER.filter(s=>per[s]).map(s => {
+    const [r,t]=per[s], p=Math.round(r/t*100);
+    const lim = s==='ethics' ? 70 : CONFIG.passPercent;
+    return `<tr><td>${SUBJ[s]}</td><td class="n">${r}/${t}</td><td><div class="mini"><i style="width:${p}%;background:${p>=lim?'var(--teal3)':'var(--orange)'}"></i></div></td></tr>`;
+  }).join('');
+  $('rvFilter').value = 'wrong'; renderReview();
+  show('result');
+  S.partRes = partRes; S.passed = pass;
+  sendScore(right, n, pct, per, usedMin);
+}
+function renderReview(){
+  const onlyWrong = $('rvFilter').value==='wrong';
+  const html = S.items.map((x, k) => {
+    const ok = x.pick===x.q.a; if(onlyWrong && ok) return '';
+    const opts = x.order.map((oi, j) => {
+      let c=''; if(oi===x.q.a) c='right'; else if(oi===x.pick) c='wrong';
+      return `<div class="opt ${c}"><span class="l">${LET[j]}</span><span>${esc(x.q.o[oi])}</span></div>`;
+    }).join('');
+    const st = x.pick===null ? '<span class="tag" style="background:#FFF1DC">ไม่ได้ตอบ</span>' : ok ? '<span class="tag" style="background:var(--okbg);color:var(--ok)">ถูก</span>' : '<span class="tag" style="background:var(--badbg);color:var(--bad)">ผิด</span>';
+    return `<div class="rv"><div class="qmeta"><span>ข้อ ${k+1} · ${SUBJ[x.q.subject]}</span>${st}</div>` +
+      (x.q.s ? `<div class="scn"><b>สถานการณ์:</b> ${esc(x.q.s)}</div>` : '') +
+      `<div class="qtext">${esc(x.q.q)}</div><div class="opts">${opts}</div></div>`;
+  }).join('');
+  $('review').innerHTML = html || '<p class="note" style="margin-top:12px">ตอบถูกทุกข้อ ไม่มีข้อให้ทบทวน</p>';
+}
+$('rvFilter').onchange = renderReview;
+$('againBtn').onclick = () => { show('home'); renderStats(); $('startBtn').click(); };
+$('homeBtn').onclick = () => { show('home'); renderStats(); };
+
+function sendScore(right, n, pct, per, usedMin){
+  if(S.mode!=='exam'){ $('sendStatus').textContent=''; return; }
+  const bySubject = {}; Object.keys(per).forEach(s => bySubject[SUBJ[s]] = per[s][0]+'/'+per[s][1]);
+  const body = JSON.stringify({ name: S.name || '(ไม่ระบุชื่อ)', score: right, total: n, percent: pct,
+    points: right*CONFIG.pointsPerQ, pass: S.passed, parts: (S.partRes||[]).map(p => `${p.right}/${p.total}${p.pass?' ผ่าน':' ไม่ผ่าน'}`).join(' | '),
+    minutes: usedMin, bySubject, time: new Date().toISOString() });
+  $('sendStatus').textContent = 'กำลังบันทึกคะแนน...';
+  api('score', { data: JSON.parse(body) }, { soft: true })
+    .then(() => $('sendStatus').textContent = 'บันทึกคะแนนให้หัวหน้าทีมแล้ว')
+    .catch(err => $('sendStatus').textContent = 'บันทึกคะแนนไม่สำเร็จ (ไม่กระทบผลสอบ)' + (err.auth ? ': ' + err.message : ''));
+}
+
+window.addEventListener('beforeunload', e => { if(S && !$('quiz').classList.contains('hidden')){ e.preventDefault(); e.returnValue=''; } });
+document.querySelectorAll('#orderChips .chip').forEach(c => c.classList.toggle('on', c.dataset.ord===ordMode));
+$('shuffleOpt').checked = store.get('shufOpt', true);
+let showSubj = store.get('showSubj', true);
+function applySubj(){
+  $('showSubj').checked = showSubj;
+  $('qsubject').classList.toggle('masked', !showSubj);
+  $('subjBtn').textContent = showSubj ? 'ซ่อนชื่อหมวด' : 'แสดงชื่อหมวด';
+  $('subjBtn').classList.toggle('off', !showSubj);
+  $('subjBtn').setAttribute('aria-pressed', String(showSubj));
+}
+$('subjBtn').onclick = () => { showSubj = !showSubj; store.set('showSubj', showSubj); applySubj(); };
+$('showSubj').onchange = () => { showSubj = $('showSubj').checked; store.set('showSubj', showSubj); applySubj(); };
+applySubj();
+/* ---------- สมาชิก ---------- */
+function busy(on){ $('busy').classList.toggle('hidden', !on); }
+function alertBox(msg){ $('mNo').classList.add('hidden'); ask(msg, 'ตกลง', () => $('mNo').classList.remove('hidden')); }
+function deviceId(){ let d = store.get('device', ''); if(!d){ d = Math.random().toString(36).slice(2) + Date.now().toString(36); store.set('device', d); } return d; }
+async function api(action, data, opt){
+  opt = opt || {};
+  let r;
+  try{
+    const res = await fetch(CONFIG.apiUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(Object.assign({ action, username: USER && USER.username, token: TOKEN }, data || {})) });
+    r = await res.json();
+  }catch(e){ throw Object.assign(new Error('เชื่อมต่อระบบไม่ได้ ตรวจสอบอินเทอร์เน็ตแล้วลองใหม่'), { net: true }); }
+  if(!r.ok){
+    const err = Object.assign(new Error(r.msg || 'เกิดข้อผิดพลาด'), { auth: !!r.auth });
+    if(r.auth && !opt.soft) endSession(r.msg);
+    throw err;
+  }
+  return r;
+}
+function applyMeta(meta){
+  META = meta; SUBJ = meta.subjects; ETH = meta.ethics_principles || {};
+  ORDER = ALL_ORDER.filter(s => SUBJ[s] && meta.counts[s]);
+  chosen = new Set(ORDER);
+}
+function watermark(text){
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="260" height="160"><text x="10" y="90" transform="rotate(-25 130 80)" font-size="18" font-family="sans-serif" fill="#004B4D">${esc(text)}</text></svg>`;
+  $('wm').style.backgroundImage = `url("data:image/svg+xml;utf8,${encodeURIComponent(svg)}")`;
+}
+function startSession(user, meta){
+  USER = user; applyMeta(meta);
+  $('uName').textContent = user.name || user.username;
+  $('uExp').textContent = `ใช้ได้ถึง ${user.expires}` + (user.daysLeft <= 7 ? ` (เหลือ ${user.daysLeft} วัน)` : '');
+  $('userbar').classList.remove('hidden');
+  watermark(`${user.username} · ${user.name || ''}`);
+  ordMode = store.get('ord', 'group');
+  show('home'); renderStats();
+}
+function endSession(msg){
+  clearInterval(tick); S = null; TOKEN = null; USER = null;
+  store.del('session');
+  $('userbar').classList.add('hidden');
+  $('lErr').textContent = msg || '';
+  $('lPass').value = '';
+  show('login');
+}
+$('loginForm').onsubmit = async e => {
+  e.preventDefault();
+  const username = $('lUser').value.trim(), password = $('lPass').value;
+  if(!username || !password) return;
+  $('loginBtn').disabled = true; $('lErr').textContent = '';
+  try{
+    const r = await api('login', { username, password, device: deviceId(), ua: navigator.userAgent });
+    TOKEN = r.token;
+    store.set('session', { username: r.user.username, token: r.token });
+    startSession(r.user, r.meta);
+  }catch(err){ $('lErr').textContent = err.message; }
+  $('loginBtn').disabled = false;
+};
+$('logoutBtn').onclick = () => ask('ออกจากระบบหรือไม่', 'ออกจากระบบ', () => { api('logout', {}, { soft: true }).catch(() => {}); endSession(''); });
+
+(async () => {
+  const sess = store.get('session', null);
+  if(!sess){ show('login'); return; }
+  USER = { username: sess.username }; TOKEN = sess.token;
+  busy(true);
+  try{ const r = await api('me'); startSession(r.user, r.meta); }
+  catch(err){ if(!err.auth){ endSession(err.message); } }
+  busy(false);
+})();
+</script>
+</body>
+</html>
+
+</body></html>
